@@ -11,10 +11,10 @@ Currently building a **GPT-style LLM from scratch** in PyTorch — tokenization,
 - **[word_prediction](https://github.com/guilhermeferreira4/word_prediction)** — Simple n-gram word prediction.
 
 ### Stack
-Python · PyTorch · SQL · scikit-learn · pandas · Power BI (learning)
+Python · PyTorch · SQL · scikit-learn · pandas
 
 ### Currently
 - Finishing the LLM from scratch (attention → full model → training)
 - Looking for Data Science / ML opportunities (junior or internship)
 
-[LinkedIn](seu-linkedin) · [Email](mailto:seu-email)
+[LinkedIn](https://www.linkedin.com/in/guilherme-martins-163415242/) · [Email](mailto:guilherme.ferreira4@proton.me)
