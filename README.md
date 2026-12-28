@@ -8,7 +8,7 @@ Currently building a **GPT-style LLM from scratch** in PyTorch — tokenization,
 
 - **[llm_from_scratch](https://github.com/guilhermeferreira4/llm_from_scratch)** — Implementing a small GPT model component by component (currently: preprocessing + embeddings).  
 - **[termo-solver](https://github.com/guilhermeferreira4/termo-solver)** — Intelligent solver for Termo (Brazilian Wordle).  
-- **[word_prediction](https://github.com/guilhermeferreira4/word_prediction)** — Simple n-gram word prediction.
+- **[quantum_simulator](https://github.com/guilhermeferreira4/quantum_simulator)** — A simple python quantum circuit simulator.
 
 ### Stack
 Python · PyTorch · SQL · scikit-learn · pandas
