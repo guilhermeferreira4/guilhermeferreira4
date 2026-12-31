@@ -17,4 +17,4 @@ Python · PyTorch · SQL · scikit-learn · pandas
 - Finishing the LLM from scratch (attention → full model → training)
 - Looking for Data Science / ML opportunities (junior or internship)
 
-[LinkedIn](https://www.linkedin.com/in/guilherme-martins-163415242/) · [Email](mailto:guilherme.ferreira4@proton.me)
+[LinkedIn](https://www.linkedin.com/in/guilherme-ferreira-163415242) · [Email](mailto:guilherme.ferreira4@proton.me)
