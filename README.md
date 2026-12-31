@@ -8,7 +8,7 @@ Currently building a **GPT-style LLM from scratch** in PyTorch — tokenization,
 
 - **[llm_from_scratch](https://github.com/guilhermeferreira4/llm_from_scratch)** — Implementing a small GPT model component by component (currently: preprocessing + embeddings).  
 - **[termo-solver](https://github.com/guilhermeferreira4/termo-solver)** — Intelligent solver for Termo (Brazilian Wordle).  
-- **[quantum_simulator](https://github.com/guilhermeferreira4/quantum_simulator)** — A simple python quantum circuit simulator.
+- **[ed_lloyd](https://github.com/guilhermeferreira4/ed_lloyd)** — Evolução Diferencial na inicialização do K-Means, comparada com k-means++ (TCC, Python)
 
 ### Stack
 Python · PyTorch · SQL · scikit-learn · pandas
